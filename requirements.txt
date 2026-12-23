@@ -1,0 +1,17 @@
+# DSSRF-miLoc runtime requirements
+# Verified with Python 3.8: tensorflow 2.11.0, lightgbm 4.3.0 / 4.6.0,
+# scikit-learn 1.0.2 / 1.3.2, numpy 1.23.5 / 1.24.4, pandas 1.5.2 / 2.0.3.
+numpy>=1.23,<1.25
+pandas>=1.5,<2.1
+scipy>=1.9
+scikit-learn>=1.0,<1.4
+tensorflow>=2.11,<2.16
+lightgbm>=4.0,<4.7
+joblib>=1.1
+
+# Optional: only needed to regenerate the Node2Vec initial embeddings
+# (feature_extraction/node2vec_init.py). The main pipeline reads the
+# precomputed embedding files from feature/ and does not import these packages.
+# node2vec==0.4.3
+# gensim==4.3.3
+# networkx==2.6.3
